@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+
+{% block titulo %}Catalogo{% endblock %}
+
+{% block contenido %}
+<h3>Instrumentos disponibles</h3>
+<ul>
+    {% for instrumento in instrumentos %}
+    <li>
+        <strong>{{ instrumento.nombre }}</strong>
+        <br>
+        <a href="{{ url_for('catalogo.detalle', id=instrumento.id) }}">Ver detalles</a>
+    </li>
+    {% endfor %}
+</ul>
+{% endblock %}

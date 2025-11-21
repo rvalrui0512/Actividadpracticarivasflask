@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+
+{% block titulo %}Inicio{% endblock %}
+
+{% block contenido %}
+<h3><em>Bienvenido a nuestra tienda de instrumentos</em></h3>
+<p>{{mensaje}}</p>
+<p>Sé paciente y tendrás tu recompensa</p>
+<a href="{{ url_for('catalogo.catalogo') }}">Ir al catálogo de instrumentos</a>
+{% endblock %}

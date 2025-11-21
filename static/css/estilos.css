@@ -1,0 +1,107 @@
+body {  
+    font-family: Arial, sans-serif;  
+    background-color: #f4f4f4;  
+    margin: 0;  
+    padding: 0;  
+}  
+header {  
+    background-color: #6d8ca3;  
+    color: #ffffff;  
+    padding: 20px 0;  
+    text-align: center;  
+}
+nav a {  
+    color: #ffffff;  
+    margin: 0 15px;  
+    text-decoration: none;  
+}  
+nav a:hover {  
+    text-decoration: underline;  
+}  
+.header-logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 0;
+}
+
+.volver-catalogo {
+    color: #35424a;
+    text-align: center;
+    background: #ffffff;
+    padding: 10px 16px;
+    border: 1px solid rgba(53,66,74,0.12);
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    font-weight: 600;
+    right: 20px;
+    bottom: 20px;
+    z-index: 1000;
+}
+
+.volver-catalogo:hover {
+    text-decoration: underline;
+    background: #f0f0f0;
+}
+
+.header-logo img,
+header img {
+    display: block;
+    margin: 0 auto;
+    max-width: 220px;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    border: 2px solid rgba(255,255,255,0.15);
+}
+.container {  
+    width: 80%;  
+    margin: auto;  
+    overflow: hidden;  
+}
+
+h1, h2, h3 {  
+    color: #333333;  
+}  
+.instrumento-detalle {  
+    text-align: center;  
+    margin-bottom: 20px;  
+}  
+
+.instrumento-detalle img {  
+    border: 2px solid #ccc;  
+    border-radius: 10px;  
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    max-width: 100%;
+    height: auto; 
+}
+ul {  
+    list-style-type: none;  
+    padding: 0;  
+}  
+li {  
+    background-color: #ffffff;  
+    margin: 5px 0;  
+    padding: 10px;  
+    border: 1px solid #ddd;  
+    border-radius: 5px;  
+}  
+a {  
+    color: #35424a;  
+    text-decoration: none;  
+    text-align: center;
+}  
+a:hover {  
+    text-decoration: underline;  
+}  
+footer {  
+    background-color: #35424a;  
+    color: #ffffff;  
+    text-align: center;  
+    padding: 10px 0;   
+    width: 100%;  
+    bottom: 0;  
+}   
+
+

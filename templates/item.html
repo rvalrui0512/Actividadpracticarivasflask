@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+
+{% block titulo %}Detalle{% endblock %}
+
+{% block contenido %}
+<h2>Detalle del Instrumento</h2>
+<div class="instrumento-detalle">
+    {% if instrumento.imagen %}
+    <img src="{{ url_for('static', filename='img/' + instrumento.imagen) }}" alt="{{ instrumento.nombre }}" width="300">
+    {% else %}
+    <img src="{{ url_for('static', filename='img/logo.jpg') }}" alt="imagen por defecto" width="300">
+    {% endif %}
+</div>
+<ul>
+    <li>Id: {{instrumento.id}}</li>
+    <li>Nombre: {{instrumento.nombre}}</li>
+    <li>Precio: {{instrumento.precio}} €</li>
+</ul>
+<p><a class="btn" href="{{ url_for('catalogo.catalogo') }}">Volver al catálogo de instrumentos</a></p>
+{% endblock %}
